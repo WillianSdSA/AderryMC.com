@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>AderryMC - Home</title>
+<style>
+/* GERAL */
+body{
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#1e1e1e,#ffa600);
+  color:rgb(251, 255, 0);
+  margin:0;
+  padding-top:80px;
+}
+
+/* MENU */
+.navbar{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(90deg,#0f0f0f,#1b1b1b);
+  display: flex;
+  justify-content: center; /* centraliza os botões */
+  align-items: center;
+  padding: 15px 0; /* menos padding nas laterais */
+  box-shadow: 0 0 15px black;
+  z-index: 1000;
+}
+
+.logo{
+  font-size: 22px;
+  font-weight: bold;
+  color: #f7fc00;
+  position: absolute; /* mantém a logo à esquerda */
+  left: 40px;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  padding:8px 12px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.menu a:hover{
+  background:#f7fc00;
+  color:black;
+  transform: translateY(-2px);
+}
+
+/* CONTAINER */
+.container{
+  max-width:900px;
+  background:#111;
+  margin:40px auto;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 0 20px rgba(0, 0, 0, 0.6);
+  text-align:center;
+}
+.logo-secao{
+  width:120px;
+  margin-bottom:10px;
+}
+.ip{
+  font-size:22px;
+  color:#1eff00;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <div class="logo">AderryMC</div>
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="comunidade.html">Comunidade</a>
+    <a href="regras.html">Regras</a>
+    <a href="punicoes.html">Punições</a>
+    <a href="info.html">Informações</a>
+  </div>
+</div>
+
+<div class="container">
+  <img src="logo.png" class="logo-secao" alt="Logo AderryMC">
+  <h1> AderryMC</h1>
+  <h3>Servidor de Minecraft criado por <b>@mariquitoo</b></h3>
+  <p>Entre agora no servidor e jogue com a comunidade!</p>
+  <h2> IP DO SERVIDOR</h2>
+  <p class="ip">aderrymc.fun</p>
+</div>
+
+<footer style="text-align:center; margin-top:40px;">
+  <p>© 2026 AderryMC</p>
+</footer>
+
+</body>
+</html>
